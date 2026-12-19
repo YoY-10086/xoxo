@@ -12,11 +12,13 @@
 
 ## 立即游玩
 
+**在线游玩（GitHub Pages）：<https://yoy-10086.github.io/xoxo/>**
+
 ### 方式一：GitHub Pages（推荐）
 仓库已包含 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml)。推送到 `main` 分支后，在仓库的 **Settings → Pages → Build and deployment** 中将 Source 设为 **GitHub Actions**，等待 `Deploy ZONE ZERO to GitHub Pages` 工作流完成，即可通过以下地址访问：
 
 ```
-https://<你的 GitHub 用户名>.github.io/<仓库名>/
+https://yoy-10086.github.io/xoxo/
 ```
 
 ### 方式二：本地直接打开
